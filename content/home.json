@@ -10,13 +10,6 @@
         {
           "start": "",
           "end": "",
-          "mobile_img": "/img/uploads/ressaca-bf-26-banners-13.png",
-          "img": "/img/uploads/ressaca-bf-26-banners-10.png",
-          "link": "https://loja.foison.com.br/black-foison"
-        },
-        {
-          "start": "",
-          "end": "",
           "img": "/img/uploads/ressaca-bf-26-banners-03.png",
           "mobile_img": "/img/uploads/ressaca-bf-26-banners-05.png",
           "link": "https://loja.foison.com.br/plotter-de-recorte-profissional-foison-e24-l-20-c699"
@@ -27,6 +20,13 @@
           "img": "/img/uploads/ressaca-bf-26-banners-04.png",
           "mobile_img": "/img/uploads/ressaca-bf-26-banners-06.png",
           "link": "https://loja.foison.com.br/kit-tudinho-foison-camy-c520"
+        },
+        {
+          "start": "",
+          "end": "",
+          "mobile_img": "/img/uploads/ressaca-bf-26-banners-13.png",
+          "img": "/img/uploads/ressaca-bf-26-banners-10.png",
+          "link": "https://loja.foison.com.br/black-foison"
         },
         {
           "start": "",
