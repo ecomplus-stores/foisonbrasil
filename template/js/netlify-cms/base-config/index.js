@@ -1089,21 +1089,22 @@ export default options => {
                 },
                 fields: [
                     {
-                        label: "Ícone",
-                        name: "image",
-                        widget: "image",
-                        required: false
-                    },
-                    {
-                        label: "Número (Ex: 559900000000) 55 + DDD + Telefone",
-                        name: "number",
-                        widget: "string"
-                    },
-                    {
-                        label: "Posição",
-                        name: "position",
-                        widget: "select",
-                        options: ["Esquerda", "Direita"]
+                        label: "Atendentes (popover do botão flutuante)",
+                        name: "atendentes",
+                        widget: "list",
+                        required: false,
+                        fields: [
+                            {
+                                label: "Nome (Ex: Suporte)",
+                                name: "title",
+                                widget: "string"
+                            },
+                            {
+                                label: "Número (Ex: 559900000000) 55 + DDD + Telefone",
+                                name: "number",
+                                widget: "string"
+                            }
+                        ]
                     }
                 ]
             },
