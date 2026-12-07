@@ -20,6 +20,13 @@
           "img": "/img/uploads/banner-geral-02.png",
           "mobile_img": "/img/uploads/banner-geral-07.png",
           "link": "https://loja.foison.com.br/foison-dh"
+        },
+        {
+          "start": "",
+          "end": "",
+          "img": "/img/uploads/banner-geral-03.png",
+          "mobile_img": "/img/uploads/banner-geral-08.png",
+          "link": "https://loja.foison.com.br/search?term=C24+E24+S24"
         }
       ]
     },
