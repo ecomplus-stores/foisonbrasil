@@ -13,6 +13,13 @@
           "img": "/img/uploads/banner-geral-01.png",
           "mobile_img": "/img/uploads/banner-geral-06.png",
           "link": "https://loja.foison.com.br/search?term=Camy+%2C+Camy+2+e+Camy+2%2B"
+        },
+        {
+          "start": "",
+          "end": "",
+          "img": "/img/uploads/banner-geral-02.png",
+          "mobile_img": "/img/uploads/banner-geral-07.png",
+          "link": "https://loja.foison.com.br/foison-dh"
         }
       ]
     },
