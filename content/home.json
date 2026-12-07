@@ -34,6 +34,13 @@
           "img": "/img/uploads/banner-geral-04.png",
           "mobile_img": "/img/uploads/banner-geral-09.png",
           "link": "https://loja.foison.com.br/foison-automaticas"
+        },
+        {
+          "start": "",
+          "end": "",
+          "img": "/img/uploads/banner-geral-05.png",
+          "mobile_img": "/img/uploads/banner-geral-10.png",
+          "link": "https://loja.foison.com.br/acessorios"
         }
       ]
     },
